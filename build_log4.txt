@@ -1,0 +1,119 @@
+=== Clean Output ===
+> C:/Program Files/Huawei/DevEco Studio\tools\node\node.exe C:/Program Files/Huawei/DevEco Studio\tools\hvigor\bin\hvigorw.js clean --no-daemon
+
+> hvigor Finished :entry:clean... after 18 ms 
+> hvigor Finished ::clean... after 1 ms 
+> hvigor BUILD SUCCESSFUL in 1 s 406 ms 
+
+
+Process finished with exit code 0
+
+=== Build Output ===
+> C:/Program Files/Huawei/DevEco Studio\tools\node\node.exe C:/Program Files/Huawei/DevEco Studio\tools\hvigor\bin\hvigorw.js --mode project -p product=default assembleApp -p buildMode=debug --no-daemon
+
+> hvigor Finished ::PreBuildApp... after 1 ms 
+> hvigor Finished :entry:default@PreBuild... after 104 ms 
+> hvigor Finished ::DuplicateDependencyCheck... after 1 ms 
+> hvigor Finished :entry:default@CreateModuleInfo... after 1 ms 
+> hvigor Finished :entry:default@GenerateMetadata... after 3 ms 
+> hvigor Finished :entry:default@ConfigureCmake... after 1 ms 
+> hvigor Finished :entry:default@MergeProfile... after 3 ms 
+> hvigor Finished :entry:default@CreateBuildProfile... after 2 ms 
+> hvigor Finished :entry:default@PreCheckSyscap... after 1 ms 
+> hvigor Finished :entry:default@GeneratePkgContextInfo... after 6 ms 
+> hvigor Finished :entry:default@GeneratePkgSdkInfo... after 2 ms 
+> hvigor Finished :entry:default@ProcessIntegratedHsp... after 1 ms 
+> hvigor Finished :entry:default@BuildNativeWithCmake... after 1 ms 
+> hvigor Finished :entry:default@MakePackInfo... after 3 ms 
+> hvigor Finished :entry:default@SyscapTransform... after 8 ms 
+> hvigor Finished :entry:default@ProcessProfile... after 94 ms 
+> hvigor Finished :entry:default@ProcessRouterMap... after 3 ms 
+> hvigor Finished :entry:default@ProcessShareConfig... after 4 ms 
+> hvigor Finished :entry:default@ProcessStartupConfig... after 2 ms 
+> hvigor Finished :entry:default@BuildNativeWithNinja... after 1 ms 
+> hvigor Finished :entry:default@ProcessResource... after 3 ms 
+> hvigor Finished :entry:default@GenerateLoaderJson... after 6 ms 
+> hvigor Finished :entry:default@ProcessLibs... after 4 ms 
+> hvigor WARN: Warning: 'app_name' conflict, first declared.
+at D:\mimocode\md-viewer-ohos\AppScope\resources\base\element\string.json
+but declared again.
+at D:\mimocode\md-viewer-ohos\entry\src\main\resources\base\element\string.json
+SkIcuLoader: datafile missing: C:\Program Files\Huawei\DevEco Studio\sdk\default\openharmony\toolchains\icudtl.dat.
+SkIcuLoader: datafile missing: C:\Program Files\Huawei\DevEco Studio\sdk\default\openharmony\previewer\common\bin\icudtl.dat.
+
+> hvigor Finished :entry:default@CompileResource... after 212 ms 
+> hvigor Finished :entry:default@DoNativeStrip... after 5 ms 
+> hvigor Finished :entry:default@BuildJS... after 5 ms 
+> hvigor Finished :entry:default@CacheNativeLibs... after 21 ms 
+> hvigor WARN: WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/entryability/EntryAbility.ets:45:16
+ 'pushUrl' has been deprecated.
+
+WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/entryability/EntryAbility.ets:70:14
+ 'pushUrl' has been deprecated.
+
+WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/entryability/EntryAbility.ets:70:14
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:31:43
+ 'getParams' has been deprecated.
+
+WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:57:39
+ 'getContext' has been deprecated.
+
+WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:70:22
+ 'showToast' has been deprecated.
+
+WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:70:22
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:90:20
+ 'showToast' has been deprecated.
+
+WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:90:20
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:153:28
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:175:34
+ Function may throw exceptions. Special handling is required.
+
+WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:179:14
+ 'back' has been deprecated.
+
+WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:192:39
+ 'getLength' has been deprecated.
+
+WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:194:14
+ 'back' has been deprecated.
+
+WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:228:50
+ 'getContext' has been deprecated.
+
+WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:243:29
+ 'getLength' has been deprecated.
+
+WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:252:26
+ 'back' has been deprecated.
+
+
+> hvigor Finished :entry:default@CompileArkTS... after 11 s 63 ms 
+> hvigor Finished :entry:default@GeneratePkgModuleJson... after 12 ms 
+> hvigor Finished :entry:default@ProcessCompiledResources... after 2 ms 
+> hvigor Finished :entry:default@PackageHap... after 483 ms 
+> hvigor Finished :entry:default@PackingCheck... after 11 ms 
+> hvigor Finished :entry:default@SignHap... after 2 s 525 ms 
+> hvigor Finished :entry:default@CollectDebugSymbol... after 4 ms 
+> hvigor Finished :entry:assembleHap... after 1 ms 
+> hvigor Finished ::MakeProjectPackInfo... after 14 ms 
+> hvigor Finished ::ProcessProjectPrivacyProfile... after 11 ms 
+> hvigor Finished ::GeneratePackRes... after 3 ms 
+> hvigor Finished ::PackageApp... after 863 ms 
+> hvigor Finished ::SignPackagesFromApp... after 7 ms 
+> hvigor Finished ::SignApp... after 1 s 502 ms 
+> hvigor Finished ::assembleApp... after 1 ms 
+> hvigor BUILD SUCCESSFUL in 24 s 136 ms 
+
+
+Process finished with exit code 0
+

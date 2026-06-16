@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Markdown file viewer for HarmonyOS"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Markdown Viewer Ability"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "MD查看器"
+    },
+    {
+      "name": "app_name",
+      "value": "MD查看器"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="160" y1="96" x2="864" y2="928" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <filter id="shadow" x="180" y="110" width="680" height="820" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="28" stdDeviation="32" flood-color="#0B1220" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" rx="224" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <path d="M308 124h300l160 160v616H308c-44.2 0-80-35.8-80-80V204c0-44.2 35.8-80 80-80z" fill="#F8FAFC"/>
+    <path d="M608 124v120c0 22.1 17.9 40 40 40h120L608 124z" fill="#DBEAFE"/>
+    <path d="M608 124v120c0 22.1 17.9 40 40 40h120" fill="none" stroke="#93C5FD" stroke-width="18" stroke-linejoin="round"/>
+    <rect x="304" y="364" width="388" height="260" rx="42" fill="#0F766E"/>
+    <text x="498" y="535" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="142" font-weight="800" letter-spacing="6" fill="#FFFFFF">MD</text>
+    <path d="M328 694h340M328 758h280" stroke="#94A3B8" stroke-width="28" stroke-linecap="round"/>
+  </g>
+</svg>

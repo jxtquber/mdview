@@ -1,0 +1,58 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\jxtqu\\.ohos\\config\\default_md-viewer-ohos_yWNNOb8QCeerVt5UPI_8E-8801E4Sl7VFh5e08e9mDo=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B5EB00F5F16980BFA4F0F4F1EE4FA7221655CCDE53FFF68C2712DDC23CB0255A5ACC141777A9180",
+          "profile": "C:\\Users\\jxtqu\\.ohos\\config\\default_md-viewer-ohos_yWNNOb8QCeerVt5UPI_8E-8801E4Sl7VFh5e08e9mDo=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\jxtqu\\.ohos\\config\\default_md-viewer-ohos_yWNNOb8QCeerVt5UPI_8E-8801E4Sl7VFh5e08e9mDo=.p12",
+          "storePassword": "0000001B0DAA541DA5B49AA0E10BE50AB36C09C8FF99795C38DA90E8151DC4FE0119B26E15A4B47DE46245"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        // 新增这一行，绑定上方签名name
+        "signingConfig": "default",
+        "compatibleSdkVersion": "5.0.0(12)",
+        "compileSdkVersion": "26.0.0",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        },
+        "targetSdkVersion": "26.0.0"
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+=== Clean Output ===
+> C:/Program Files/Huawei/DevEco Studio\tools\node\node.exe C:/Program Files/Huawei/DevEco Studio\tools\hvigor\bin\hvigorw.js clean --no-daemon
+
+> hvigor Finished :entry:clean... after 2 ms 
+> hvigor Finished ::clean... after 1 ms 
+> hvigor BUILD SUCCESSFUL in 1 s 275 ms 
+
+
+Process finished with exit code 0
+
+=== Build Output ===
+> C:/Program Files/Huawei/DevEco Studio\tools\node\node.exe C:/Program Files/Huawei/DevEco Studio\tools\hvigor\bin\hvigorw.js --mode project -p product=default assembleApp -p buildMode=debug --no-daemon
+
+> hvigor Finished ::PreBuildApp... after 1 ms 
+> hvigor Finished :entry:default@PreBuild... after 100 ms 
+> hvigor Finished ::DuplicateDependencyCheck... after 1 ms 
+> hvigor Finished :entry:default@CreateModuleInfo... after 1 ms 
+> hvigor Finished :entry:default@GenerateMetadata... after 3 ms 
+> hvigor Finished :entry:default@ConfigureCmake... after 1 ms 
+> hvigor Finished :entry:default@MergeProfile... after 4 ms 
+> hvigor Finished :entry:default@CreateBuildProfile... after 2 ms 
+> hvigor Finished :entry:default@PreCheckSyscap... after 1 ms 
+> hvigor Finished :entry:default@GeneratePkgContextInfo... after 8 ms 
+> hvigor Finished :entry:default@GeneratePkgSdkInfo... after 3 ms 
+> hvigor Finished :entry:default@ProcessIntegratedHsp... after 1 ms 
+> hvigor Finished :entry:default@BuildNativeWithCmake... after 1 ms 
+> hvigor Finished :entry:default@MakePackInfo... after 3 ms 
+> hvigor Finished :entry:default@SyscapTransform... after 14 ms 
+> hvigor Finished :entry:default@ProcessProfile... after 131 ms 
+> hvigor Finished :entry:default@ProcessRouterMap... after 3 ms 
+> hvigor Finished :entry:default@ProcessShareConfig... after 4 ms 
+> hvigor Finished :entry:default@ProcessStartupConfig... after 2 ms 
+> hvigor Finished :entry:default@BuildNativeWithNinja... after 2 ms 
+> hvigor Finished :entry:default@ProcessResource... after 9 ms 
+> hvigor Finished :entry:default@GenerateLoaderJson... after 7 ms 
+> hvigor Finished :entry:default@ProcessLibs... after 6 ms 
+> hvigor WARN: Warning: 'app_name' conflict, first declared.
+at D:\mimocode\md-viewer-ohos\AppScope\resources\base\element\string.json
+but declared again.
+at D:\mimocode\md-viewer-ohos\entry\src\main\resources\base\element\string.json
+SkIcuLoader: datafile missing: C:\Program Files\Huawei\DevEco Studio\sdk\default\openharmony\toolchains\icudtl.dat.
+SkIcuLoader: datafile missing: C:\Program Files\Huawei\DevEco Studio\sdk\default\openharmony\previewer\common\bin\icudtl.dat.
+
+> hvigor Finished :entry:default@CompileResource... after 244 ms 
+> hvigor Finished :entry:default@DoNativeStrip... after 2 ms 
+> hvigor Finished :entry:default@BuildJS... after 2 ms 
+> hvigor Finished :entry:default@CacheNativeLibs... after 10 ms 
+> hvigor ERROR: Failed :entry:default@CompileArkTS... 
+> hvigor WARN: 
+1 WARN: ArkTS:WARN: For details about ArkTS syntax errors, see FAQs
+2 WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/entryability/EntryAbility.ets:34:16
+ 'pushUrl' has been deprecated.
+
+3 WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/entryability/EntryAbility.ets:58:14
+ 'pushUrl' has been deprecated.
+
+4 WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/entryability/EntryAbility.ets:58:14
+ Function may throw exceptions. Special handling is required.
+
+5 WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:28:27
+ 'getParams' has been deprecated.
+
+6 WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:54:23
+ 'getContext' has been deprecated.
+
+7 WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:66:22
+ 'showToast' has been deprecated.
+
+8 WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:66:22
+ Function may throw exceptions. Special handling is required.
+
+9 WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:86:20
+ 'showToast' has been deprecated.
+
+10 WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:86:20
+ Function may throw exceptions. Special handling is required.
+
+11 WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:149:28
+ Function may throw exceptions. Special handling is required.
+
+12 WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:180:34
+ Function may throw exceptions. Special handling is required.
+
+13 WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:184:14
+ 'back' has been deprecated.
+
+14 WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:197:39
+ 'getLength' has been deprecated.
+
+15 WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:199:14
+ 'back' has been deprecated.
+
+16 WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:233:25
+ 'getContext' has been deprecated.
+
+17 WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:248:29
+ 'getLength' has been deprecated.
+
+18 WARN: ArkTS:WARN File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/pages/Index.ets:257:26
+ 'back' has been deprecated.
+
+> hvigor ERROR: ArkTS Compiler Error
+1 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/entryability/EntryAbility.ets:36:19
+
+
+2 ERROR: 10605038 ArkTS Compiler Error
+Error Message: Object literal must correspond to some explicitly declared class or interface (arkts-no-untyped-obj-literals) At File: D:/mimocode/md-viewer-ohos/entry/src/main/ets/entryability/EntryAbility.ets:60:17
+
+
+COMPILE RESULT:FAIL {ERROR:3 WARN:18}
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+> hvigor ERROR: BUILD FAILED in 23 s 93 ms 
+
+
+Process finished with exit code -1
+

@@ -1,0 +1,18 @@
+# HarmonyOS build artifacts
+/build/
+**/build/
+
+# IDE
+.idea/
+*.iml
+local.properties
+
+# hvigor
+.hvigor/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db

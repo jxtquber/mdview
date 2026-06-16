@@ -1,0 +1,204 @@
+{
+  "module": {
+    "name": "entry",
+    "type": "entry",
+    "description": "$string:module_desc",
+    "mainElement": "EntryAbility",
+    "deviceTypes": [
+      "phone",
+      "tablet"
+    ],
+    "deliveryWithInstall": true,
+    "installationFree": false,
+    "pages": "$profile:main_pages",
+    "requestPermissions": [
+      {
+        "name": "ohos.permission.INTERNET"
+      }
+    ],
+    "abilities": [
+      {
+        "name": "EntryAbility",
+        "srcEntry": "./ets/entryability/EntryAbility.ets",
+        "description": "$string:EntryAbility_desc",
+        "icon": "$media:icon",
+        "label": "$string:EntryAbility_label",
+        "startWindowIcon": "$media:startIcon",
+        "startWindowBackground": "$color:start_window_background",
+        "exported": true,
+        "skills": [
+          {
+            "entities": [
+              "entity.system.home"
+            ],
+            "actions": [
+              "action.system.home"
+            ]
+          },
+          {
+            "entities": [
+              "entity.system.default"
+            ],
+            "actions": [
+              "ohos.want.action.viewData"
+            ],
+            "uris": [
+              {
+                "scheme": "file",
+                "utd": "general.markdown",
+                "maxFileSupported": 1,
+                "linkFeature": "FileOpen"
+              },
+              {
+                "scheme": "content",
+                "utd": "general.markdown",
+                "maxFileSupported": 1,
+                "linkFeature": "FileOpen"
+              },
+              {
+                "scheme": "file",
+                "utd": "general.plain-text",
+                "pathRegex": ".*\\.(md|markdown|txt|MD|MARKDOWN|TXT)$",
+                "maxFileSupported": 1,
+                "linkFeature": "FileOpen"
+              },
+              {
+                "scheme": "content",
+                "utd": "general.plain-text",
+                "pathRegex": ".*\\.(md|markdown|txt|MD|MARKDOWN|TXT)$",
+                "maxFileSupported": 1,
+                "linkFeature": "FileOpen"
+              },
+              {
+                "scheme": "file",
+                "type": "text/markdown",
+                "maxFileSupported": 1,
+                "linkFeature": "FileOpen"
+              },
+              {
+                "scheme": "content",
+                "type": "text/markdown",
+                "maxFileSupported": 1,
+                "linkFeature": "FileOpen"
+              },
+              {
+                "scheme": "file",
+                "type": "text/plain",
+                "pathRegex": ".*\\.(md|markdown|txt|MD|MARKDOWN|TXT)$",
+                "maxFileSupported": 1,
+                "linkFeature": "FileOpen"
+              },
+              {
+                "scheme": "content",
+                "type": "text/plain",
+                "pathRegex": ".*\\.(md|markdown|txt|MD|MARKDOWN|TXT)$",
+                "maxFileSupported": 1,
+                "linkFeature": "FileOpen"
+              },
+              {
+                "scheme": "file",
+                "type": "application/octet-stream",
+                "pathRegex": ".*\\.(md|markdown|txt|MD|MARKDOWN|TXT)$",
+                "maxFileSupported": 1,
+                "linkFeature": "FileOpen"
+              },
+              {
+                "scheme": "content",
+                "type": "application/octet-stream",
+                "pathRegex": ".*\\.(md|markdown|txt|MD|MARKDOWN|TXT)$",
+                "maxFileSupported": 1,
+                "linkFeature": "FileOpen"
+              },
+              {
+                "scheme": "file",
+                "pathRegex": ".*\\.(md|markdown|txt|MD|MARKDOWN|TXT)$",
+                "maxFileSupported": 1,
+                "linkFeature": "FileOpen"
+              },
+              {
+                "scheme": "content",
+                "pathRegex": ".*\\.(md|markdown|txt|MD|MARKDOWN|TXT)$",
+                "maxFileSupported": 1,
+                "linkFeature": "FileOpen"
+              }
+            ]
+          },
+          {
+            "entities": [
+              "entity.system.default"
+            ],
+            "actions": [
+              "ohos.want.action.sendData"
+            ],
+            "uris": [
+              {
+                "scheme": "file",
+                "utd": "general.markdown",
+                "maxFileSupported": 1,
+                "linkFeature": "FileOpen"
+              },
+              {
+                "scheme": "content",
+                "utd": "general.markdown",
+                "maxFileSupported": 1,
+                "linkFeature": "FileOpen"
+              },
+              {
+                "scheme": "file",
+                "type": "text/markdown",
+                "maxFileSupported": 1,
+                "linkFeature": "FileOpen"
+              },
+              {
+                "scheme": "content",
+                "type": "text/markdown",
+                "maxFileSupported": 1,
+                "linkFeature": "FileOpen"
+              },
+              {
+                "scheme": "file",
+                "type": "text/plain",
+                "pathRegex": ".*\\.(md|markdown|txt|MD|MARKDOWN|TXT)$",
+                "maxFileSupported": 1,
+                "linkFeature": "FileOpen"
+              },
+              {
+                "scheme": "content",
+                "type": "text/plain",
+                "pathRegex": ".*\\.(md|markdown|txt|MD|MARKDOWN|TXT)$",
+                "maxFileSupported": 1,
+                "linkFeature": "FileOpen"
+              },
+              {
+                "scheme": "file",
+                "type": "application/octet-stream",
+                "pathRegex": ".*\\.(md|markdown|txt|MD|MARKDOWN|TXT)$",
+                "maxFileSupported": 1,
+                "linkFeature": "FileOpen"
+              },
+              {
+                "scheme": "content",
+                "type": "application/octet-stream",
+                "pathRegex": ".*\\.(md|markdown|txt|MD|MARKDOWN|TXT)$",
+                "maxFileSupported": 1,
+                "linkFeature": "FileOpen"
+              },
+              {
+                "scheme": "file",
+                "pathRegex": ".*\\.(md|markdown|txt|MD|MARKDOWN|TXT)$",
+                "maxFileSupported": 1,
+                "linkFeature": "FileOpen"
+              },
+              {
+                "scheme": "content",
+                "pathRegex": ".*\\.(md|markdown|txt|MD|MARKDOWN|TXT)$",
+                "maxFileSupported": 1,
+                "linkFeature": "FileOpen"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

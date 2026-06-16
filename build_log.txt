@@ -1,0 +1,32 @@
+=== Clean Output ===
+> C:/Program Files/Huawei/DevEco Studio\tools\node\node.exe C:/Program Files/Huawei/DevEco Studio\tools\hvigor\bin\hvigorw.js clean --no-daemon
+
+> hvigor Finished :entry:clean... after 21 ms 
+> hvigor Finished ::clean... after 1 ms 
+> hvigor BUILD SUCCESSFUL in 1 s 553 ms 
+
+
+Process finished with exit code 0
+
+=== Build Output ===
+> C:/Program Files/Huawei/DevEco Studio\tools\node\node.exe C:/Program Files/Huawei/DevEco Studio\tools\hvigor\bin\hvigorw.js --mode project -p product=default assembleApp -p buildMode=debug --no-daemon
+
+> hvigor Finished ::PreBuildApp... after 1 ms 
+> hvigor ERROR: Failed :entry:default@PreBuild... 
+> hvigor ERROR: 00303221 Configuration Error
+Error Message: The ohos.permission.READ_USER_CHOSEN_FILES permission under requestPermissions must be a value that is predefined within the SDK or a custom one that you have included under definePermissions.
+At file: D:\mimocode\md-viewer-ohos\entry\src\main\module.json5
+
+* Try the following:
+  > Modify the permission configuration in the preceding file.
+
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+> hvigor ERROR: BUILD FAILED in 1 s 583 ms 
+
+
+Process finished with exit code -1
+
